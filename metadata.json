@@ -1,0 +1,6 @@
+{
+  "name": "Campus Event Analytics & Management Platform",
+  "description": "A Google Student Ambassador campus event tracking, management, and analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
